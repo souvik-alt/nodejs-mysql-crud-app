@@ -1,0 +1,21 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables (IMPORTANT)
+.env
+.env.*
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp

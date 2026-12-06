@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database home</title>
+</head>
+<body>
+    <h1>Number of data present in the database is:<%=data%></h1>
+    <h3>Enter the submit button to check the data.</h3>
+    <form method="get" action="/users">
+        <button type="submit">check data</button>
+    </form>
+    <div>
+        <form method="get" action="/insert">
+            <h3>Do you want to add more data</h3>
+            <h3>If yes,click the below button</h3>
+            <button type="submit">Insert</button>
+        </form>
+    </div>
+</body>
+</html>
